@@ -256,6 +256,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Rimili04/LeetCode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Rimili04/LeetCode/tree/master/1068-product-sales-analysis-i) |
 | [3475-dna-pattern-recognition](https://github.com/Rimili04/LeetCode/tree/master/3475-dna-pattern-recognition) |
+| [3482-analyze-organization-hierarchy](https://github.com/Rimili04/LeetCode/tree/master/3482-analyze-organization-hierarchy) |
 | [3564-seasonal-sales-analysis](https://github.com/Rimili04/LeetCode/tree/main/3564-seasonal-sales-analysis/) | Medium |
 ## Matrix
 |  |
