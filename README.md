@@ -250,6 +250,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0601-human-traffic-of-stadium](https://github.com/Rimili04/LeetCode/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0619-biggest-single-number](https://github.com/Rimili04/LeetCode/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/Rimili04/LeetCode/tree/master/0620-not-boring-movies) |
+| [0626-exchange-seats](https://github.com/Rimili04/LeetCode/tree/master/0626-exchange-seats) |
 | [3564-seasonal-sales-analysis](https://github.com/Rimili04/LeetCode/tree/main/3564-seasonal-sales-analysis/) | Medium |
 ## Matrix
 |  |
