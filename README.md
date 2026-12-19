@@ -252,6 +252,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0620-not-boring-movies](https://github.com/Rimili04/LeetCode/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/Rimili04/LeetCode/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/Rimili04/LeetCode/tree/master/0627-swap-sex-of-employees) |
+| [1045-customers-who-bought-all-products](https://github.com/Rimili04/LeetCode/tree/master/1045-customers-who-bought-all-products) |
 | [3564-seasonal-sales-analysis](https://github.com/Rimili04/LeetCode/tree/main/3564-seasonal-sales-analysis/) | Medium |
 ## Matrix
 |  |
