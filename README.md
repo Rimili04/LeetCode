@@ -13,6 +13,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -70,6 +71,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Rimili04/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Rimili04/LeetCode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Rimili04/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Rimili04/LeetCode/tree/main/0173-binary-search-tree-iterator/) | Medium |
@@ -563,4 +565,8 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
