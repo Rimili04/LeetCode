@@ -11,6 +11,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0048-rotate-image](https://github.com/Rimili04/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0060-permutation-sequence](https://github.com/Rimili04/LeetCode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -102,6 +103,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0059-spiral-matrix-ii](https://github.com/Rimili04/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Rimili04/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rimili04/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Rimili04/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Rimili04/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Rimili04/LeetCode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
