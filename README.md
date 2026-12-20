@@ -105,6 +105,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0063-unique-paths-ii](https://github.com/Rimili04/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rimili04/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/Rimili04/LeetCode/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/Rimili04/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Rimili04/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Rimili04/LeetCode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -291,6 +292,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Rimili04/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Rimili04/LeetCode/tree/master/0068-text-justification) |
 | [0946-validate-stack-sequences](https://github.com/Rimili04/LeetCode/tree/main/0946-validate-stack-sequences/) | Medium |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Rimili04/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Rimili04/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
@@ -308,6 +310,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0049-group-anagrams](https://github.com/Rimili04/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0065-valid-number](https://github.com/Rimili04/LeetCode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Rimili04/LeetCode/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/Rimili04/LeetCode/tree/main/0071-simplify-path/) | Medium |
 | [0072-edit-distance](https://github.com/Rimili04/LeetCode/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/Rimili04/LeetCode/tree/main/0079-word-search/) | Medium |
