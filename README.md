@@ -14,6 +14,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Rimili04/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -43,6 +44,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Rimili04/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rimili04/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/Rimili04/LeetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Rimili04/LeetCode/tree/main/0072-edit-distance/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Rimili04/LeetCode/tree/main/0115-distinct-subsequences/) | Hard |
@@ -569,4 +571,8 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Rimili04/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
