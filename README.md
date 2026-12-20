@@ -12,6 +12,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0060-permutation-sequence](https://github.com/Rimili04/LeetCode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Rimili04/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -289,6 +290,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Rimili04/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
 | [0946-validate-stack-sequences](https://github.com/Rimili04/LeetCode/tree/main/0946-validate-stack-sequences/) | Medium |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Rimili04/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Rimili04/LeetCode/tree/main/1260-shift-2d-grid/) | Easy |
@@ -305,6 +307,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0038-count-and-say](https://github.com/Rimili04/LeetCode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Rimili04/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0065-valid-number](https://github.com/Rimili04/LeetCode/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/Rimili04/LeetCode/tree/main/0071-simplify-path/) | Medium |
 | [0072-edit-distance](https://github.com/Rimili04/LeetCode/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/Rimili04/LeetCode/tree/main/0079-word-search/) | Medium |
@@ -340,6 +343,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Rimili04/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Rimili04/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/Rimili04/LeetCode/tree/master/0137-single-number-ii) |
 | [0957-prison-cells-after-n-days](https://github.com/Rimili04/LeetCode/tree/main/0957-prison-cells-after-n-days/) | Medium |
