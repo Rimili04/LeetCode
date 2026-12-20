@@ -10,6 +10,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0009-palindrome-number](https://github.com/Rimili04/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/Rimili04/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0060-permutation-sequence](https://github.com/Rimili04/LeetCode/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -36,6 +37,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Rimili04/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0045-jump-game-ii](https://github.com/Rimili04/LeetCode/tree/main/0045-jump-game-ii/) | Medium |
+| [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/Rimili04/LeetCode/tree/main/0072-edit-distance/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Rimili04/LeetCode/tree/main/0115-distinct-subsequences/) | Hard |
@@ -541,4 +543,8 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Rimili04/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Rimili04/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
