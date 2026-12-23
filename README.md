@@ -102,6 +102,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0035-search-insert-position](https://github.com/Rimili04/LeetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/Rimili04/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Rimili04/LeetCode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Rimili04/LeetCode/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/Rimili04/LeetCode/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/Rimili04/LeetCode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Rimili04/LeetCode/tree/main/0047-permutations-ii/) | Medium |
@@ -408,6 +409,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Rimili04/LeetCode/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Rimili04/LeetCode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Rimili04/LeetCode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Rimili04/LeetCode/tree/main/0047-permutations-ii/) | Medium |
 | [0077-combinations](https://github.com/Rimili04/LeetCode/tree/main/0077-combinations/) | Medium |
