@@ -464,6 +464,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0959-regions-cut-by-slashes](https://github.com/Rimili04/LeetCode/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Rimili04/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rimili04/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [3310-remove-methods-from-project](https://github.com/Rimili04/LeetCode/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rimili04/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -474,6 +475,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0959-regions-cut-by-slashes](https://github.com/Rimili04/LeetCode/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Rimili04/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rimili04/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [3310-remove-methods-from-project](https://github.com/Rimili04/LeetCode/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rimili04/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -614,6 +616,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Rimili04/LeetCode/tree/master/0133-clone-graph) |
+| [3310-remove-methods-from-project](https://github.com/Rimili04/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Ordered Set
 |  |
 | ------- |
