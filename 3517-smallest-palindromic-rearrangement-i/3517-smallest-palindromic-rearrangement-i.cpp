@@ -1,17 +1,20 @@
+
 class Solution {
 public:
     string smallestPalindrome(string s) {
         vector<int> freq(26, 0);
 
-        for (char c : s)
-            freq[c - 'a']++;
+        for (char ch : s)
+            freq[ch - 'a']++;
 
-        string half = "", mid = "";
+        string half = "";
+        string mid = "";
 
         for (int i = 0; i < 26; i++) {
-            half.append(freq[i] / 2, char('a' + i));
-            if (freq[i] % 2)
-                mid = char('a' + i);
+            half += string(freq[i] / 2, 'a' + i);
+
+            if (freq[i] % 2 == 1)
+                mid += char('a' + i);
         }
 
         string rev = half;
