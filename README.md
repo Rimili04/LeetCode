@@ -17,6 +17,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0070-climbing-stairs](https://github.com/Rimili04/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0319-bulb-switcher](https://github.com/Rimili04/LeetCode/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rimili04/LeetCode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0957-prison-cells-after-n-days](https://github.com/Rimili04/LeetCode/tree/main/0957-prison-cells-after-n-days/) | Medium |
@@ -607,4 +608,8 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Rimili04/LeetCode/tree/master/0037-sudoku-solver) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rimili04/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
