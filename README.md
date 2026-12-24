@@ -568,6 +568,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0486-predict-the-winner](https://github.com/Rimili04/LeetCode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Rimili04/LeetCode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Rimili04/LeetCode/tree/master/1406-stone-game-iii) |
 | [1872-stone-game-viii](https://github.com/Rimili04/LeetCode/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/Rimili04/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 ## Nim Game
@@ -579,6 +580,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0486-predict-the-winner](https://github.com/Rimili04/LeetCode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Rimili04/LeetCode/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/Rimili04/LeetCode/tree/master/1406-stone-game-iii) |
 | [1872-stone-game-viii](https://github.com/Rimili04/LeetCode/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/Rimili04/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 ## String Matching
