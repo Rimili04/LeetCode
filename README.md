@@ -16,6 +16,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0069-sqrtx](https://github.com/Rimili04/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Rimili04/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Rimili04/LeetCode/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0227-basic-calculator-ii](https://github.com/Rimili04/LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0319-bulb-switcher](https://github.com/Rimili04/LeetCode/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -132,6 +133,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0084-largest-rectangle-in-histogram](https://github.com/Rimili04/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0130-surrounded-regions](https://github.com/Rimili04/LeetCode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/Rimili04/LeetCode/tree/master/0137-single-number-ii) |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/Rimili04/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0486-predict-the-winner](https://github.com/Rimili04/LeetCode/tree/master/0486-predict-the-winner) |
@@ -216,6 +218,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0037-sudoku-solver](https://github.com/Rimili04/LeetCode/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Rimili04/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0133-clone-graph](https://github.com/Rimili04/LeetCode/tree/master/0133-clone-graph) |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/Rimili04/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Rimili04/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/Rimili04/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
@@ -506,6 +509,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 ## Geometry
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0973-k-closest-points-to-origin](https://github.com/Rimili04/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Heap (Priority Queue)
 |  |
@@ -657,4 +661,12 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Rimili04/LeetCode/tree/master/0319-bulb-switcher) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Rimili04/LeetCode/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
