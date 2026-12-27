@@ -44,6 +44,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Rimili04/LeetCode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3870-count-commas-in-range](https://github.com/Rimili04/LeetCode/tree/main/3870-count-commas-in-range/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/Rimili04/LeetCode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Rimili04/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -342,6 +343,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Rimili04/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3498-reverse-degree-of-a-string](https://github.com/Rimili04/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Rimili04/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Rimili04/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -383,6 +385,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Rimili04/LeetCode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Rimili04/LeetCode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rimili04/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Rimili04/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
