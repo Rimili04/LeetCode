@@ -188,6 +188,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [3842-toggle-light-bulbs](https://github.com/Rimili04/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rimili04/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Rimili04/LeetCode/tree/master/3886-sum-of-sortable-integers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rimili04/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -530,6 +531,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | [0974-subarray-sums-divisible-by-k](https://github.com/Rimili04/LeetCode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Rimili04/LeetCode/tree/main/0995-minimum-number-of-k-consecutive-bit-flips/) | Hard |
 | [1872-stone-game-viii](https://github.com/Rimili04/LeetCode/tree/main/1872-stone-game-viii/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rimili04/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
