@@ -309,6 +309,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 | ------- |
 | [0175-combine-two-tables](https://github.com/Rimili04/LeetCode/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Rimili04/LeetCode/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0182-duplicate-emails](https://github.com/Rimili04/LeetCode/tree/master/0182-duplicate-emails) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Rimili04/LeetCode/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/Rimili04/LeetCode/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/Rimili04/LeetCode/tree/main/0584-find-customer-referee/) | Easy |
