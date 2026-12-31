@@ -652,6 +652,7 @@ C++ solutions to LeetCode problems with clean, optimized, and well-structured im
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Rimili04/LeetCode/tree/master/0133-clone-graph) |
+| [1791-find-center-of-star-graph](https://github.com/Rimili04/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/Rimili04/LeetCode/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rimili04/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Ordered Set
